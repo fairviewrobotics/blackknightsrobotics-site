@@ -4,7 +4,7 @@
   "homepage": "http://blackknightsrobotics.org",
   "private": true,
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
   "dependencies": {
     "@testing-library/jest-dom": "^5.17.0",
