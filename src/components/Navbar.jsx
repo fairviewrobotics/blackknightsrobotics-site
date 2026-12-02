@@ -45,7 +45,7 @@ function Navbar() {
         <div className="navbar-container">
           <Link to="/" className="navbar-logo" onClick={closeMobileMenu}>
             {fullTitle ? "Black Knights Robotics" : "Black Knights"}
-            <img src="/images/blackknightslogo.png" alt="Logo"></img>
+            <img src="/images/photo.png" alt="Logo"></img>
           </Link>
           <div className="menu-icon" onClick={handleClick}>
             <i className={click ? "fas fa-times" : "fas fa-bars"}></i>
